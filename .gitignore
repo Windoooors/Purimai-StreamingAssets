@@ -1,7 +1,3 @@
-example_chart.meta
-example_chart/bg.png
-example_chart/bg.png.meta
-example_chart/maidata.txt
-example_chart/maidata.txt.meta
-example_chart/track.mp3
-example_chart/track.mp3.meta
+.DS_Store
+/star_path
+/star_path.meta
