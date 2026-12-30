@@ -1,0 +1,1720 @@
+{
+  "LoaderVersion": "2.0.0",
+  "Version": "2.0.0",
+  "Author": "Purimai",
+  "DisplayNameEn": "Default",
+  "DisplayNameZh": "默认",
+  "DescriptionEn": "Purimai default theme",
+  "DescriptionZh": "Purimai 的默认主题",
+  "HasJudgeCircleColor": true,
+  "HoldColorRelatedHoldEffect": false,
+  "Textures": [
+    {
+      "Key": "tap",
+      "Path": "textures/tap.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_break",
+      "Path": "textures/tap_break.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_break_glowing",
+      "Path": "textures/tap_break_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_each",
+      "Path": "textures/tap_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_line",
+      "Path": "textures/tap_line.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_break_line",
+      "Path": "textures/tap_break_line.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_each_line",
+      "Path": "textures/tap_each_line.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "tap_ex",
+      "Path": "textures/tap_ex.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "hold",
+      "Path": "textures/hold.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Border": [
+        0.0,
+        70.0,
+        0.0,
+        70.0
+      ]
+    },
+    {
+      "Key": "hold_each",
+      "Path": "textures/hold_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Border": [
+        0.0,
+        70.0,
+        0.0,
+        70.0
+      ]
+    },
+    {
+      "Key": "hold_each_glowing",
+      "Path": "textures/hold_each_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "hold_glowing",
+      "Path": "textures/hold_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "hold_end_glow",
+      "Path": "textures/hold_end_glow.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "hold_each_end_glow",
+      "Path": "textures/hold_each_end_glow.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "hold_ex",
+      "Path": "textures/hold_ex.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Border": [
+        0.0,
+        70.0,
+        0.0,
+        70.0
+      ]
+    },
+    {
+      "Key": "hold_break",
+      "Path": "textures/hold_break.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Border": [
+        0.0,
+        70.0,
+        0.0,
+        70.0
+      ]
+    },
+    {
+      "Key": "hold_break_glowing",
+      "Path": "textures/hold_break_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Border": [
+        0.0,
+        70.0,
+        0.0,
+        70.0
+      ]
+    },
+    {
+      "Key": "hold_break_end_glow",
+      "Path": "textures/hold_break_end_glow.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_clove",
+      "Path": "textures/touch_clove.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.763889
+      ]
+    },
+    {
+      "Key": "touch_clove_each",
+      "Path": "textures/touch_clove_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.763889
+      ]
+    },
+    {
+      "Key": "touch_dot",
+      "Path": "textures/touch_dot.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_dot_each",
+      "Path": "textures/touch_dot_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_just_border",
+      "Path": "textures/touch_just_border.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_overlap_border",
+      "Path": "textures/touch_overlap_border.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_overlap_border_large",
+      "Path": "textures/touch_overlap_border_large.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_overlap_border_large_each",
+      "Path": "textures/touch_overlap_border_large_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_overlap_border_each",
+      "Path": "textures/touch_overlap_border_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "touch_hold_clove_0",
+      "Path": "textures/touch_hold_clove_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.76
+      ]
+    },
+    {
+      "Key": "touch_hold_clove_1",
+      "Path": "textures/touch_hold_clove_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.76
+      ]
+    },
+    {
+      "Key": "touch_hold_clove_2",
+      "Path": "textures/touch_hold_clove_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.76
+      ]
+    },
+    {
+      "Key": "touch_hold_clove_3",
+      "Path": "textures/touch_hold_clove_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.76
+      ]
+    },
+    {
+      "Key": "touch_hold_progress_border",
+      "Path": "textures/touch_hold_progress_border.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star",
+      "Path": "textures/star.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_break",
+      "Path": "textures/star_break.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_break_glowing",
+      "Path": "textures/star_break_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_multiple_break",
+      "Path": "textures/star_multiple_break.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_multiple_break_glowing",
+      "Path": "textures/star_multiple_break_glowing.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_multiple",
+      "Path": "textures/star_multiple.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_multiple_each",
+      "Path": "textures/star_multiple_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_each",
+      "Path": "textures/star_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_line",
+      "Path": "textures/star_line.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_ex",
+      "Path": "textures/star_ex.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "star_multiple_ex",
+      "Path": "textures/star_multiple_ex.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_arrow",
+      "Path": "textures/slide_arrow.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_arrow_each",
+      "Path": "textures/slide_arrow_each.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_0",
+      "Path": "textures/slide_wifi_arrow_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_1",
+      "Path": "textures/slide_wifi_arrow_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_2",
+      "Path": "textures/slide_wifi_arrow_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_3",
+      "Path": "textures/slide_wifi_arrow_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_4",
+      "Path": "textures/slide_wifi_arrow_4.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_5",
+      "Path": "textures/slide_wifi_arrow_5.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_6",
+      "Path": "textures/slide_wifi_arrow_6.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_7",
+      "Path": "textures/slide_wifi_arrow_7.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_8",
+      "Path": "textures/slide_wifi_arrow_8.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_9",
+      "Path": "textures/slide_wifi_arrow_9.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_10",
+      "Path": "textures/slide_wifi_arrow_10.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_0",
+      "Path": "textures/slide_wifi_arrow_each_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_1",
+      "Path": "textures/slide_wifi_arrow_each_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_2",
+      "Path": "textures/slide_wifi_arrow_each_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_3",
+      "Path": "textures/slide_wifi_arrow_each_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_4",
+      "Path": "textures/slide_wifi_arrow_each_4.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_5",
+      "Path": "textures/slide_wifi_arrow_each_5.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_6",
+      "Path": "textures/slide_wifi_arrow_each_6.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_7",
+      "Path": "textures/slide_wifi_arrow_each_7.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_8",
+      "Path": "textures/slide_wifi_arrow_each_8.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_9",
+      "Path": "textures/slide_wifi_arrow_each_9.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_each_10",
+      "Path": "textures/slide_wifi_arrow_each_10.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_0",
+      "Path": "textures/slide_wifi_arrow_break_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_1",
+      "Path": "textures/slide_wifi_arrow_break_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_2",
+      "Path": "textures/slide_wifi_arrow_break_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_3",
+      "Path": "textures/slide_wifi_arrow_break_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_4",
+      "Path": "textures/slide_wifi_arrow_break_4.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_5",
+      "Path": "textures/slide_wifi_arrow_break_5.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_6",
+      "Path": "textures/slide_wifi_arrow_break_6.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_7",
+      "Path": "textures/slide_wifi_arrow_break_7.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_8",
+      "Path": "textures/slide_wifi_arrow_break_8.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_9",
+      "Path": "textures/slide_wifi_arrow_break_9.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_wifi_arrow_break_10",
+      "Path": "textures/slide_wifi_arrow_break_10.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "slide_arrow_break",
+      "Path": "textures/slide_arrow_break.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_circle_0",
+      "Path": "textures/judge_slide_perfect_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.114544339,
+        0.411739826
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_circle_1",
+      "Path": "textures/judge_slide_perfect_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.514312446
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_circle_2",
+      "Path": "textures/judge_slide_perfect_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9041823,
+        0.421281457
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_circle_3",
+      "Path": "textures/judge_slide_perfect_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.115324616,
+        0.5166979
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_line_0",
+      "Path": "textures/judge_slide_perfect_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.0380774252,
+        0.639149
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_line_1",
+      "Path": "textures/judge_slide_perfect_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9424158,
+        0.639149
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_wifi_0",
+      "Path": "textures/judge_slide_perfect_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_perfect_wifi_1",
+      "Path": "textures/judge_slide_perfect_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_circle_0",
+      "Path": "textures/judge_slide_fast_good_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.11376407,
+        0.411739826
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_circle_1",
+      "Path": "textures/judge_slide_fast_good_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.514312446
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_circle_2",
+      "Path": "textures/judge_slide_fast_good_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9041823,
+        0.421281457
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_circle_3",
+      "Path": "textures/judge_slide_fast_good_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.115324616,
+        0.5166979
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_line_0",
+      "Path": "textures/judge_slide_fast_good_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.0380774252,
+        0.64224124
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_line_1",
+      "Path": "textures/judge_slide_fast_good_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9424158,
+        0.63605684
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_wifi_0",
+      "Path": "textures/judge_slide_fast_good_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_good_wifi_1",
+      "Path": "textures/judge_slide_fast_good_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_circle_0",
+      "Path": "textures/judge_slide_fast_great_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.11376407,
+        0.416510642
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_circle_1",
+      "Path": "textures/judge_slide_fast_great_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.5190833
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_circle_2",
+      "Path": "textures/judge_slide_fast_great_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9041823,
+        0.421281457
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_circle_3",
+      "Path": "textures/judge_slide_fast_great_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.114544339,
+        0.514312446
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_line_0",
+      "Path": "textures/judge_slide_fast_great_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.0380774252,
+        0.63605684
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_line_1",
+      "Path": "textures/judge_slide_fast_great_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9424158,
+        0.63605684
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_wifi_0",
+      "Path": "textures/judge_slide_fast_great_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_fast_great_wifi_1",
+      "Path": "textures/judge_slide_fast_great_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_circle_0",
+      "Path": "textures/judge_slide_late_good_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.11376407,
+        0.414125234
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_circle_1",
+      "Path": "textures/judge_slide_late_good_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90340203,
+        0.511927068
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_circle_2",
+      "Path": "textures/judge_slide_late_good_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.418896049
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_circle_3",
+      "Path": "textures/judge_slide_late_good_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.114544339,
+        0.5190833
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_line_0",
+      "Path": "textures/judge_slide_late_good_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.03729715,
+        0.64224124
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_line_1",
+      "Path": "textures/judge_slide_late_good_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9424158,
+        0.63605684
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_wifi_0",
+      "Path": "textures/judge_slide_late_good_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_good_wifi_1",
+      "Path": "textures/judge_slide_late_good_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_circle_0",
+      "Path": "textures/judge_slide_late_great_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.11376407,
+        0.423666865
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_circle_1",
+      "Path": "textures/judge_slide_late_great_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.5166979
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_circle_2",
+      "Path": "textures/judge_slide_late_great_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.418896049
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_circle_3",
+      "Path": "textures/judge_slide_late_great_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.112983793,
+        0.514312446
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_line_0",
+      "Path": "textures/judge_slide_late_great_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.0380774252,
+        0.64224124
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_line_1",
+      "Path": "textures/judge_slide_late_great_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9424158,
+        0.63605684
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_wifi_0",
+      "Path": "textures/judge_slide_late_great_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_great_wifi_1",
+      "Path": "textures/judge_slide_late_great_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_circle_0",
+      "Path": "textures/judge_slide_late_miss_circle_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.114544339,
+        0.418896049
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_circle_1",
+      "Path": "textures/judge_slide_late_miss_circle_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.90496254,
+        0.514312446
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_circle_2",
+      "Path": "textures/judge_slide_late_miss_circle_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9041823,
+        0.416510642
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_circle_3",
+      "Path": "textures/judge_slide_late_miss_circle_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.114544339,
+        0.5190833
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_line_0",
+      "Path": "textures/judge_slide_late_miss_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.0380774252,
+        0.6453334
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_line_1",
+      "Path": "textures/judge_slide_late_miss_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.9439763,
+        0.639149
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_wifi_0",
+      "Path": "textures/judge_slide_late_miss_wifi_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_slide_late_miss_wifi_1",
+      "Path": "textures/judge_slide_late_miss_wifi_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_circle",
+      "Path": "textures/judge_circle.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "judge_circle_glow",
+      "Path": "textures/judge_circle_glow.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "each_line_0",
+      "Path": "textures/each_line_0.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "each_line_1",
+      "Path": "textures/each_line_1.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "each_line_2",
+      "Path": "textures/each_line_2.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Key": "each_line_3",
+      "Path": "textures/each_line_3.png",
+      "PixelsPerUnit": 100.0,
+      "Pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Effects": [
+    {
+      "Key": "tap_burst_perfect",
+      "Path": "effects/tap_burst_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_burst_great",
+      "Path": "effects/tap_burst_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_burst_good",
+      "Path": "effects/tap_burst_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_burst_break_perfect",
+      "Path": "effects/tap_burst_break_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_burst_break_great",
+      "Path": "effects/tap_burst_break_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_burst_break_good",
+      "Path": "effects/tap_burst_break_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "touch_burst_perfect",
+      "Path": "effects/touch_burst_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "touch_burst_great",
+      "Path": "effects/touch_burst_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "touch_burst_good",
+      "Path": "effects/touch_burst_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.6,
+        3.6
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_perfect",
+      "Path": "effects/judge_text_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_great",
+      "Path": "effects/judge_text_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_good",
+      "Path": "effects/judge_text_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_miss",
+      "Path": "effects/judge_text_miss.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_2600",
+      "Path": "effects/judge_text_break_2600.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_2550",
+      "Path": "effects/judge_text_break_2550.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_2500",
+      "Path": "effects/judge_text_break_2500.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_2000",
+      "Path": "effects/judge_text_break_2000.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_1500",
+      "Path": "effects/judge_text_break_1500.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_1250",
+      "Path": "effects/judge_text_break_1250.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "judge_text_break_1000",
+      "Path": "effects/judge_text_break_1000.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.125,
+        1.5
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "offset_fast",
+      "Path": "effects/offset_fast.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        2.8225,
+        1.3548
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "offset_late",
+      "Path": "effects/offset_late.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        2.8225,
+        1.3548
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "area_a_ripple",
+      "Path": "effects/area_a_ripple.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.2,
+        3.2
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    },
+    {
+      "Key": "tap_hold_ripple_perfect",
+      "Path": "effects/tap_hold_ripple_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "tap_hold_ripple_great",
+      "Path": "effects/tap_hold_ripple_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "tap_hold_ripple_good",
+      "Path": "effects/tap_hold_ripple_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "touch_hold_ripple_perfect",
+      "Path": "effects/touch_hold_ripple_perfect.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "touch_hold_ripple_great",
+      "Path": "effects/touch_hold_ripple_great.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "touch_hold_ripple_good",
+      "Path": "effects/touch_hold_ripple_good.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        3.072,
+        3.072
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": true
+    },
+    {
+      "Key": "fireworks",
+      "Path": "effects/fireworks.pseq",
+      "Fps": 120.0,
+      "WorldSize": [
+        11.892,
+        11.892
+      ],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "Loop": false
+    }
+  ],
+  "SfxData": [
+    {
+      "Key": "cue",
+      "Path": "sfx/cue_sound.wav"
+    },
+    {
+      "Key": "slide",
+      "Path": "sfx/slide_sound.wav"
+    },
+    {
+      "Key": "slided_break",
+      "Path": "sfx/break_slide_slide_sound.wav"
+    },
+    {
+      "Key": "break_extra",
+      "Path": "sfx/break_extra_sound.wav"
+    },
+    {
+      "Key": "break_perfect",
+      "Path": "sfx/break_perfect_sound.wav"
+    },
+    {
+      "Key": "break_great",
+      "Path": "sfx/break_great_sound.wav"
+    },
+    {
+      "Key": "perfect",
+      "Path": "sfx/perfect_sound.wav"
+    },
+    {
+      "Key": "great",
+      "Path": "sfx/great_sound.wav"
+    },
+    {
+      "Key": "good",
+      "Path": "sfx/good_sound.wav"
+    },
+    {
+      "Key": "ex",
+      "Path": "sfx/ex_sound.wav"
+    },
+    {
+      "Key": "break_slide_launch",
+      "Path": "sfx/break_slide_launch_sound.wav"
+    },
+    {
+      "Key": "touch_fireworks",
+      "Path": "sfx/touch_fireworks.wav"
+    },
+    {
+      "Key": "touch",
+      "Path": "sfx/touch.wav"
+    },
+    {
+      "Key": "touch_hold",
+      "Path": "sfx/touch_hold.wav"
+    }
+  ]
+}
